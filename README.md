@@ -137,3 +137,7 @@
 不要手工修改 `known_marketplaces.json`，也不要通过删除整个 `.workbuddy` 目录回滚。
 
 版本变更见 [CHANGELOG.md](CHANGELOG.md)。
+
+## 许可
+
+本仓库中程建都有权许可的原创部分自本次许可变更起采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。第三方材料保留原有许可和署名，已授出的旧版许可不受影响。 不包括第三方平台、外部工具、头像、标识及独立的用户材料。
